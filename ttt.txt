@@ -1,2 +1,2 @@
 userName:rajatsng1
-PassWord:Rajat123
+TestP:1000
